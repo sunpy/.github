@@ -1,0 +1,32 @@
+[tool.gilesbot]
+[tool.gilesbot.pull_requests]
+enabled = true
+
+[tool.gilesbot.org_vetting]
+enabled = true
+allowlist = "https://raw.githubusercontent.com/sunpy/.github/main/contributor-allowlist.txt"
+message = """
+Hi 👋 and thank you for your contribution to SunPy!
+
+We automatically close pull requests from new contributors, so this is not a judgement on your work.
+We may reopen it once you've introduced yourself and we've confirmed that it follows our AI usage policy.
+
+## Getting involved in the SunPy community
+We welcome contributors from all backgrounds who have an interest in SunPy and solar physics!
+SunPy is a community-driven project for solar physics research, and we especially want to encourage solar physicists, students, and anyone interested in the project to get involved, learn, and contribute.
+
+Please join our [SunPy new contributors chat](https://matrix.to/#/#sunpy-new-contributors:openastronomy.org) on Element/Matrix and introduce yourself with a post that includes:
+- A brief introduction to yourself, including your background and what interests you about SunPy.
+- A link to this pull request, and how the bug or missing feature affects your work.
+
+A maintainer will then take a look and can reopen your pull request.
+
+## A note on AI tools
+Before introducing yourself, please read our [AI usage policy](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html).
+It does not allow pull requests generated with AI tools for the sake of contributing, such as automated bug hunts or drive-by fixes, or where the author cannot explain the motivation and implementation.
+In short: **any contribution should be worth more to the project than the effort required to review and maintain it**, and **technical correctness alone does not mean we will accept the contribution.**
+"""
+
+maintainer_preamble = """
+If you know this is an existing SunPy contributor, or the contributor has introduced themselves and the PR complies with our [AI policy](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html), you may reopen the PR.
+"""
